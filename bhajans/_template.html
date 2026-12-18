@@ -1,0 +1,39 @@
+<!--
+  SABM Bhajan Template
+  ====================
+  How to add a new bhajan:
+  1. Copy this file and rename it (e.g., my-new-bhajan.html) inside the bhajans/ folder.
+  2. Fill in the attributes on <section> below:
+     - data-title    : Lowercase English title (used for search & sorting)
+     - data-title-hi : Hindi / Devanagari title (optional, for A/अ/అ toggle)
+     - data-title-te : Telugu title (optional, for A/अ/అ toggle)
+     - data-deity    : One of: ganesha, devi, shiva, murugan, ayyappa, rama, krishna, vishnu, hanuman, sai baba
+     - data-singer   : Singer name (optional)
+  3. Replace the English, Hindi (Devanagari), and Telugu lyrics in the 3 <td> cells below.
+  4. Add the new filename (e.g., "my-new-bhajan.html") to bhajans/list.json.
+-->
+<section class="bhajan-card" data-title="your bhajan title" data-title-hi="हिन्दी शीर्षक" data-title-te="తెలుగు శీర్షిక" data-deity="hanuman" data-singer="">
+  <div class="bhajan-title"><span class="title-num"></span> Your Bhajan Title</div>
+  <table class="bhajan-table">
+    <tr>
+      <td>
+        Line 1 in English<br/>
+        Line 2 in English<br/><br/>
+        Stanza 2 Line 1<br/>
+        Stanza 2 Line 2
+      </td>
+      <td class="deva">
+        हिन्दी पंक्ति 1<br/>
+        हिन्दी पंक्ति 2<br/><br/>
+        अंतरा 2 पंक्ति 1<br/>
+        अंतरा 2 पंक्ति 2
+      </td>
+      <td class="telugu">
+        తెలుగు పంక్తి 1<br/>
+        తెలుగు పంక్తి 2<br/><br/>
+        చరణం 2 పంక్తి 1<br/>
+        చరణం 2 పంక్తి 2
+      </td>
+    </tr>
+  </table>
+</section>
